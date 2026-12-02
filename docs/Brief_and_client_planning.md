@@ -25,7 +25,7 @@ If you would like to propose a project idea for 2027/28 then please do get in to
 1. [Maths Recommender](Maths_Recommender)
 2. [A Declarative MLIR Dialect for the AHB Protocol](A_Declarative_MLIR_Dialect_for_the_AHB_Protocol)
 3. [Text Immersion](Text_Immersion)
-4. [OncoBench NHS: Real-World Oncology Outcomes](OncoBench_NHS:_Real-World_Oncology_Outcomes)
+4. [OncoBench NHS: Real-World Oncology Outcomes](OncoBench_NHS_Real-World_Oncology_Outcomes)
 5. [Global Green Solutions](Global_Green_Solutions)
 6. [ARM PIL Emulator](ARM_PIL_Emulator)
 7. [Medical Edge Vision](Medical_Edge_Vision)

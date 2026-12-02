@@ -5,4 +5,4 @@ Contact: David Jeffery
 
 Previous project in 2013 won the professional achievement prize for
 [Scrobble Exchange: A massively multiplayer
-game](Scrobble_Exchange:_A_massively_multiplayer_game)
+game](Scrobble_Exchange_A_massively_multiplayer_game)

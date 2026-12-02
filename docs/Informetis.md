@@ -44,7 +44,7 @@ or trading systems.
 - [Fly-past Finance](Fly-past_Finance)
 - [AI racing market](AI_racing_market)
 - [Scrobble Exchange: A massively multiplayer
-  game](Scrobble_Exchange:_A_massively_multiplayer_game)
+  game](Scrobble_Exchange_A_massively_multiplayer_game)
 
 Revised suggestion:
 
