@@ -28,7 +28,7 @@ jobs:
           path: .cache
           restore-keys: |
             zensical-
-      - run: pip install zensical
+      - run: pip install zensical==0.1.4
       - run: zensical build
 
       - name: Upload static files as artifact
