@@ -57,8 +57,9 @@ If you would like to propose a project idea for 2027/28 then please do get in to
 - Flea by Douce
 - Riverlane
   
-### Potential Clients (for 2027)
+### Potential Clients (for 2028)
 
+- [GResearch](https://github.com/g-research)
 - Zanado - Quantum Compiler
 - Vianca Shah - AI for Medical Tools
 - [IMC](IMC) - Contact Campus events
